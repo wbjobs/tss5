@@ -66,3 +66,20 @@ export const DEFAULT_COLORS = [
 export function generateId(): string {
   return Math.random().toString(36).substring(2, 11);
 }
+
+export interface SceneState {
+  solids: Solid[];
+  selectedSolidId: string | null;
+  nextColorIndex: number;
+}
+
+export interface MeasurementResult {
+  distance: number;
+  angle: number;
+  pointA: [number, number, number];
+  pointB: [number, number, number];
+  normalA: [number, number, number];
+  normalB: [number, number, number];
+  solidIdA: string;
+  solidIdB: string;
+}

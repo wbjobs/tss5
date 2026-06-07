@@ -361,3 +361,105 @@ html, body, #root {
   margin-bottom: 2px;
   text-align: center;
 }
+
+.measurement-result {
+  background-color: #16213e;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.measurement-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid #1a1a2e;
+}
+
+.measurement-item:last-child {
+  border-bottom: none;
+}
+
+.measurement-label {
+  font-size: 13px;
+  color: #888;
+}
+
+.measurement-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4ad94a;
+  font-family: "Consolas", "Monaco", monospace;
+}
+
+.measure-mode-indicator {
+  color: #ffd700 !important;
+  font-weight: bold;
+  padding-left: 16px;
+  margin-left: 16px;
+  border-left: 1px solid #533483;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn:disabled:hover {
+  transform: none;
+  filter: none;
+}
+
+.tool-section {
+  margin-bottom: 16px;
+}
+
+.undo-redo-section {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.undo-redo-section .btn {
+  flex: 1;
+  margin: 0;
+}
+
+.history-info {
+  font-size: 12px;
+  color: #666;
+  padding: 8px;
+  background-color: #16213e;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.history-info .saving {
+  color: #ffd700;
+}
+
+.tool-mode-buttons {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tool-mode-buttons .btn {
+  flex: 1;
+  margin: 0;
+}
+
+.tool-mode-buttons .btn.active {
+  box-shadow: 0 0 0 2px #e94560;
+}
+
+.measurement-hint {
+  font-size: 11px;
+  color: #ffd700;
+  text-align: center;
+  padding: 8px;
+  background-color: rgba(255, 215, 0, 0.1);
+  border-radius: 4px;
+  margin-top: 8px;
+}
